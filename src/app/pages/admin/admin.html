@@ -1,0 +1,72 @@
+<div class="admin-container">
+
+    <h1>Admin Panel</h1>
+    <input
+type="text"
+placeholder="Enter Name"
+[(ngModel)]="newName"
+>
+
+<input
+type="text"
+placeholder="Enter Role"
+[(ngModel)]="newRole"
+>
+
+<button (click)="addUser()">
+  Add User
+</button>
+
+<br><br>
+<input
+type="text"
+placeholder="Search User"
+[(ngModel)]="searchText"
+(input)="searchUser()"
+/>
+
+    <table>
+
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Role</th>
+            <th>Action</th>
+        </tr>
+ 
+        <tr *ngFor="let user of filteredUsers">
+
+
+            <td>{{user.id}}</td>
+
+            <td>{{user.name}}</td>
+
+            <td>{{user.role}}</td>
+            <td>
+  <button (click)="deleteUser(user.id)">
+    Delete
+  </button>
+  <button (click)="editUser(user)">
+    Edit
+  </button>
+  <div *ngIf="editingUserId === user.id">
+
+  <input type="text" [(ngModel)]="editName">
+
+  <input type="text" [(ngModel)]="editRole">
+
+  <button (click)="saveEdit(user)">
+    Save
+  </button>
+
+</div>
+</td>
+
+          
+        </tr>
+
+    </table>
+    <br><br>
+    <button (click)="logout()">Logout</button>
+
+</div>

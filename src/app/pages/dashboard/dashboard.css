@@ -1,0 +1,17 @@
+.dashboard-container{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background:#f4f4f4;
+}
+
+h1{
+    color:#1d2746;
+    font-size:40px;
+}
+
+p{
+    font-size:20px;
+}
