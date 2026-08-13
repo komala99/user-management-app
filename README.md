@@ -1,59 +1,128 @@
-# UserManagementApp
+# User Management Application
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.12.
+## Overview
 
-## Development server
+User Management Application is a web application built with Angular for managing users through a simple and responsive interface.
 
-To start a local development server, run:
+The application includes user authentication, admin functionality, dashboard access, and CRUD operations for managing user information.
+
+## Features
+
+* User login and authentication
+* Admin dashboard
+* User management
+* Create, read, update, and delete user records
+* Form validation
+* User data management using browser storage
+* Responsive user interface
+
+## Technologies Used
+
+* Angular
+* TypeScript
+* HTML
+* CSS
+* JavaScript
+* LocalStorage
+
+## Project Structure
+
+```text
+user-management-app/
+|
+├── src/
+│   ├── app/
+│   │   ├── components/
+│   │   ├── services/
+│   │   └── ...
+│   ├── assets/
+│   └── styles.css
+|
+├── public/
+├── package.json
+├── angular.json
+└── README.md
+```
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/komala99/user-management-app.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd user-management-app
+```
+
+Install the dependencies:
+
+```bash
+npm install
+```
+
+## Run the Application
+
+Start the development server:
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Open the application in your browser:
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+```text
+http://localhost:4200/
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Build
 
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
+To create a production build:
 
 ```bash
 ng build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+The generated files will be available in the `dist/` directory.
 
-## Running unit tests
+## Testing
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+Run the unit tests using:
 
 ```bash
 ng test
 ```
 
-## Running end-to-end tests
+## Learning Outcomes
 
-For end-to-end (e2e) testing, run:
+Through this project, I gained practical experience in:
 
-```bash
-ng e2e
-```
+* Angular application development
+* TypeScript
+* Component-based architecture
+* User authentication
+* CRUD operations
+* Form handling and validation
+* Browser LocalStorage
+* Frontend application structure
+* Git and GitHub
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+## Future Improvements
 
-## Additional Resources
+* Connect the application to a backend API
+* Add a database for persistent user data
+* Implement JWT-based authentication
+* Add role-based authorization
+* Improve UI and accessibility
+* Add automated testing
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## Author
+
+Komala
+
+GitHub: https://github.com/komala99
+
+LinkedIn: https://www.linkedin.com/in/komalap043
